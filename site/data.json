@@ -4360,6 +4360,20 @@
       "subtype": "Run",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-01",
+      "hour": 11,
+      "subtype": "Ride",
+      "type": "Ride",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-01",
+      "hour": 19,
+      "subtype": "Swim",
+      "type": "Swim",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -8109,6 +8123,15 @@
           "distance": 28453.9,
           "elevation_gain": 32.0,
           "moving_time": 3333.0
+        },
+        "2026-12-01": {
+          "activity_ids": [
+            21188523292
+          ],
+          "count": 1,
+          "distance": 37710.2,
+          "elevation_gain": 98.0,
+          "moving_time": 4625.0
         }
       },
       "Run": {
@@ -9751,6 +9774,15 @@
           "distance": 2450.0,
           "elevation_gain": 0.0,
           "moving_time": 2771.0
+        },
+        "2026-12-01": {
+          "activity_ids": [
+            21194399358
+          ],
+          "count": 1,
+          "distance": 575.0,
+          "elevation_gain": 0.0,
+          "moving_time": 689.0
         }
       },
       "TrailRun": {
@@ -9797,7 +9829,7 @@
       }
     }
   },
-  "generated_at": "2026-12-01T05:31:35.062320+00:00",
+  "generated_at": "2026-12-02T12:52:08.682518+00:00",
   "other_bucket": "OtherSports",
   "type_meta": {
     "Hike": {
