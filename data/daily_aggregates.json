@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:59:40.567324+00:00",
+  "generated_at": "2026-12-09T01:09:47.012743+00:00",
   "years": {
     "2024": {
       "Ride": {
@@ -3774,6 +3774,15 @@
           "distance": 81755.7,
           "elevation_gain": 446.0,
           "moving_time": 10589.0
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            21274640598
+          ],
+          "count": 1,
+          "distance": 35563.0,
+          "elevation_gain": 65.0,
+          "moving_time": 4145.0
         }
       },
       "Run": {
@@ -5470,6 +5479,15 @@
           "distance": 1800.0,
           "elevation_gain": 0.0,
           "moving_time": 2033.0
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            21278179989
+          ],
+          "count": 1,
+          "distance": 500.0,
+          "elevation_gain": 0.0,
+          "moving_time": 500.0
         }
       },
       "TrailRun": {
