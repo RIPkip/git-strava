@@ -4437,6 +4437,13 @@
       "subtype": "Swim",
       "type": "Swim",
       "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "hour": 19,
+      "subtype": "Swim",
+      "type": "Swim",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -9927,6 +9934,15 @@
           "distance": 500.0,
           "elevation_gain": 0.0,
           "moving_time": 500.0
+        },
+        "2026-12-10": {
+          "activity_ids": [
+            21300968994
+          ],
+          "count": 1,
+          "distance": 2325.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2672.0
         }
       },
       "TrailRun": {
@@ -9973,7 +9989,7 @@
       }
     }
   },
-  "generated_at": "2026-12-10T05:29:02.543289+00:00",
+  "generated_at": "2026-12-11T07:27:36.541485+00:00",
   "other_bucket": "OtherSports",
   "type_meta": {
     "Hike": {
