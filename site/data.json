@@ -4500,6 +4500,13 @@
       "subtype": "Swim",
       "type": "Swim",
       "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 12,
+      "subtype": "Ride",
+      "type": "Ride",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -8330,6 +8337,15 @@
           "distance": 34251.2,
           "elevation_gain": 82.0,
           "moving_time": 4223.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            21400042614
+          ],
+          "count": 1,
+          "distance": 101219.0,
+          "elevation_gain": 350.0,
+          "moving_time": 11958.0
         }
       },
       "Run": {
@@ -10117,7 +10133,7 @@
       }
     }
   },
-  "generated_at": "2026-12-18T19:29:51.679762+00:00",
+  "generated_at": "2026-12-19T19:00:03.102665+00:00",
   "other_bucket": "OtherSports",
   "type_meta": {
     "Hike": {
