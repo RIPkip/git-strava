@@ -4514,6 +4514,20 @@
       "subtype": "Run",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-22",
+      "hour": 12,
+      "subtype": "Ride",
+      "type": "Ride",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-22",
+      "hour": 15,
+      "subtype": "RockClimbing",
+      "type": "RockClimbing",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -8353,6 +8367,26 @@
           "distance": 101219.0,
           "elevation_gain": 350.0,
           "moving_time": 11958.0
+        },
+        "2026-12-22": {
+          "activity_ids": [
+            21431038769
+          ],
+          "count": 1,
+          "distance": 41647.2,
+          "elevation_gain": 43.0,
+          "moving_time": 4678.0
+        }
+      },
+      "RockClimbing": {
+        "2026-12-22": {
+          "activity_ids": [
+            21434300096
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 5745.0
         }
       },
       "Run": {
@@ -10149,7 +10183,7 @@
       }
     }
   },
-  "generated_at": "2026-12-21T22:23:19.563565+00:00",
+  "generated_at": "2026-12-22T20:41:18.700169+00:00",
   "other_bucket": "OtherSports",
   "type_meta": {
     "Hike": {
@@ -10159,6 +10193,10 @@
     "Ride": {
       "accent": "ed2b1a",
       "label": "Ride"
+    },
+    "RockClimbing": {
+      "accent": "#fb5607",
+      "label": "Rock Climbing"
     },
     "Run": {
       "accent": "#387a19",
@@ -10184,6 +10222,7 @@
   "types": [
     "Hike",
     "Ride",
+    "RockClimbing",
     "Run",
     "Swim",
     "TrailRun",
