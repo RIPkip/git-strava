@@ -7762,5 +7762,17 @@
     "start_date_local": "2026-12-22T15:28:00Z",
     "type": "RockClimbing",
     "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 5484.8,
+    "elevation_gain": 8.0,
+    "id": 21444271898,
+    "moving_time": 1742.0,
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-23T14:40:00Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
