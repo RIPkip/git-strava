@@ -7798,5 +7798,17 @@
     "start_date_local": "2026-12-24T11:31:31Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 131192.0,
+    "elevation_gain": 174.0,
+    "id": 21465261716,
+    "moving_time": 16821.0,
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-25T12:41:05Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
